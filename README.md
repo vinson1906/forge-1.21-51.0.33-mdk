@@ -1,9 +1,4 @@
 # Minecraft Forge Modding — Alexandrite Mod
-
-A general-purpose `README.md` for a **Minecraft Forge** mod project. This is written for a **Forge 1.21** / **Forge 51.0.33 MDK**-style workspace (`forge-1.21-51.0.33-mdk`) and highlights the two changes made today.
-
-> **Note:** The GitHub repository `https://github.com/vinson1906/forge-1.21-51.0.33-mdk` is not publicly accessible (GitHub returns **404 Page not found**), so this README is a clean template based on standard Minecraft Forge MDK structure and the details you provided. Fill in project-specific details, license, and mod metadata before publishing.
-
 ---
 
 ## Overview
