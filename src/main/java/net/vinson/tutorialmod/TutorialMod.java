@@ -33,7 +33,7 @@ public class TutorialMod
 
         modEventBus.addListener(this::commonSetup);
 
-        // Register ourselves for server and other game events we are interested in
+        // Register ourselves for server and other game events we are interested
         MinecraftForge.EVENT_BUS.register(this);
 
 
