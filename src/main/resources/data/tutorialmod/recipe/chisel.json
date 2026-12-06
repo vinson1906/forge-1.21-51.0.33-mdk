@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "tutorialmod:alexandrite"
+    }
+  },
+  "pattern": [
+    "  A",
+    " A ",
+    "A  "
+  ],
+  "result": {
+    "id": "tutorialmod:chisel",
+    "count": 1
+  }
+
+}

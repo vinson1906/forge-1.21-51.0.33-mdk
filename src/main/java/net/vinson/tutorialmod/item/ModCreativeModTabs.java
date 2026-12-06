@@ -21,6 +21,7 @@ public class ModCreativeModTabs {
                     .title(Component.translatable("creativetab.tutorialmod.alexandrite_items"))
                     .displayItems((itemDisplayParameters, output) ->{
                         output.accept(ModItems.ALEXANDRITE.get());
+                        output.accept(ModItems.CHISEL.get());
                         output.accept(ModItems.RAW_ALEXANDRITE.get());
                     }).build() );
 
@@ -32,6 +33,8 @@ public class ModCreativeModTabs {
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.ALEXANDRITE_BLOCK.get());
                         output.accept(ModBlocks.RAW_ALEXANDRITE_BLOCK.get());
+                        output.accept(ModBlocks.ALEXANDRITE_ORE.get());
+                        output.accept(ModBlocks.ALEXANDRITE_DEEPSLATE_ORE.get());
                     }).build());
 
     public static void register(IEventBus eventBus){
