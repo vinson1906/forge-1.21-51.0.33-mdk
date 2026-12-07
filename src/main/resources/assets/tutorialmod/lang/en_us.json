@@ -13,6 +13,11 @@
   "block.tutorialmod.magic_block": "Magic Block",
 
   "creativetab.tutorialmod.alexandrite_items": "Alexandrite Items",
-  "creativetab.tutorialmod.alexandrite_blocks": "Alexandrite Blocks"
+  "creativetab.tutorialmod.alexandrite_blocks": "Alexandrite Blocks",
+
+  "tooltip.tutorialmod.chisel.tooltip": "Press §9Shift§r for more Info",
+
+  "tooltip.tutorialmod.chisel_shift_down.tooltip": "A §9Magical Stick§r That Converts leaf block --> iron block alexandrite block --> diamond block and dirt --> alexandrite block when right click the block",
+  "tooltip.tutorialmod.magic_block.tooltip": "A §9Magic Block§r That Converts Raw Alexandrite to Diamond"
 
 }
