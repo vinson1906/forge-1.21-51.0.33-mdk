@@ -38,6 +38,20 @@ public class ModCreativeModTabs {
                         output.accept(ModBlocks.ALEXANDRITE_ORE.get());
                         output.accept(ModBlocks.ALEXANDRITE_DEEPSLATE_ORE.get());
                         output.accept(ModBlocks.MAGIC_BLOCK.get());
+
+                        output.accept(ModBlocks.ALEXANDRITE_DOOR.get());
+                        output.accept(ModBlocks.ALEXANDRITE_TRAP_DOOR.get());
+
+                        output.accept(ModBlocks.ALEXANDRITE_FENCE.get());
+                        output.accept(ModBlocks.ALEXANDRITE_FENCE_GATE.get());
+
+                        output.accept(ModBlocks.ALEXANDRITE_WALL.get());
+                        output.accept(ModBlocks.ALEXANDRITE_BUTTON.get());
+                        output.accept(ModBlocks.ALEXANDRITE_PRESSURE_PLATE.get());
+
+                        output.accept(ModBlocks.ALEXANDRITE_STAIR.get());
+                        output.accept(ModBlocks.ALEXANDRITE_SLAB.get());
+
                     }).build());
 
     public static void register(IEventBus eventBus){

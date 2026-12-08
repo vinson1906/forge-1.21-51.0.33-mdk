@@ -36,5 +36,9 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.ALEXANDRITE_ORE.get());
 
+        tag(BlockTags.FENCES).add(ModBlocks.ALEXANDRITE_FENCE.get());
+        tag(BlockTags.FENCE_GATES).add(ModBlocks.ALEXANDRITE_FENCE_GATE.get());
+        tag(BlockTags.WALLS).add(ModBlocks.ALEXANDRITE_WALL.get());
+
     }
 }
