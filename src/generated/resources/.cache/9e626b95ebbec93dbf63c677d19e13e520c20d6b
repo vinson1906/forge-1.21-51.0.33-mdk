@@ -1,0 +1,5 @@
+// 1.21	2026-12-08T11:44:24.4730625	Tags for minecraft:block mod id tutorialmod
+b8fde9fd5948d266056ff19538d8bb4ea801e8fa data/minecraft/tags/block/mineable/pickaxe.json
+b1bab1e90f55555d80124da9b144a78e2f6bd408 data/minecraft/tags/block/needs_diamond_tool.json
+73432599c4abe7f625a06c4082bfdd0549d536ed data/minecraft/tags/block/needs_iron_tool.json
+b444034cace3014cea128307a2e3b563128df416 data/minecraft/tags/block/needs_stone_tool.json

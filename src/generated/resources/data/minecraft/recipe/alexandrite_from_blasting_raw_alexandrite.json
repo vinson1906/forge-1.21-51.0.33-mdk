@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 120,
+  "experience": 1.0,
+  "group": "alexandrite",
+  "ingredient": {
+    "item": "tutorialmod:raw_alexandrite"
+  },
+  "result": {
+    "id": "tutorialmod:alexandrite"
+  }
+}
