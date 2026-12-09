@@ -12,6 +12,7 @@ import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.vinson.tutorialmod.TutorialMod;
+import net.vinson.tutorialmod.block.custom.AlexandriteLampBlock;
 import net.vinson.tutorialmod.block.custom.MagicBlock;
 import net.vinson.tutorialmod.item.ModItems;
 
@@ -67,6 +68,11 @@ import java.util.function.Supplier;
                     BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().noOcclusion()));
     public static final RegistryObject<TrapDoorBlock> ALEXANDRITE_TRAP_DOOR = registerBlock("alexandrite_trap_door",
             () -> new TrapDoorBlock(BlockSetType.IRON,BlockBehaviour.Properties.of().strength(3f).requiresCorrectToolForDrops().noOcclusion()));
+
+
+//    custum langton block
+    public  static final RegistryObject<Block> ALEXANDRITE_LAMP = registerBlock("alexandrite_lamp",
+        () -> new AlexandriteLampBlock(BlockBehaviour.Properties.of().strength(3f).lightLevel(state -> state.getValue(AlexandriteLampBlock.CLICKED) ? 15 :0)));
 
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block){

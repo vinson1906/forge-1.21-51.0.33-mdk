@@ -1,8 +1,11 @@
 package net.vinson.tutorialmod.datagen;
 
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.client.model.generators.BlockStateProvider;
+import net.minecraftforge.client.model.generators.ConfiguredModel;
 import net.minecraftforge.client.model.generators.ModelBuilder;
 import net.minecraftforge.client.model.generators.ModelFile;
 import net.minecraftforge.common.data.ExistingFileHelper;
@@ -10,6 +13,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.vinson.tutorialmod.TutorialMod;
 import net.vinson.tutorialmod.block.ModBlocks;
+import net.vinson.tutorialmod.block.custom.AlexandriteLampBlock;
 
 public class ModBlockStateProvider extends BlockStateProvider {
     public ModBlockStateProvider(PackOutput output, ExistingFileHelper exFileHelper) {
@@ -42,6 +46,27 @@ public class ModBlockStateProvider extends BlockStateProvider {
             blockItem(ModBlocks.ALEXANDRITE_PRESSURE_PLATE);
             blockItem(ModBlocks.ALEXANDRITE_TRAP_DOOR, "_bottom");
             blockItem(ModBlocks.ALEXANDRITE_FENCE_GATE);
+
+            customLamp();
+    }
+
+    private void customLamp() {
+        getVariantBuilder(ModBlocks.ALEXANDRITE_LAMP.get()).forAllStates(state -> {
+            if(state.getValue(AlexandriteLampBlock.CLICKED)){
+                return new ConfiguredModel[]{
+                        new ConfiguredModel(models().cubeAll("alexandrite_lamp_on",
+                                ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "block/" + "alexandrite_lamp_on")))};
+                }
+            else {
+                return new ConfiguredModel[]{
+                        new ConfiguredModel(models().cubeAll("alexandrite_off",
+                                ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "block/"+"alexandrite_lamp_off")))
+                };
+            }
+        });
+
+        simpleBlockItem(ModBlocks.ALEXANDRITE_LAMP.get(), models().cubeAll("alexandrite_lamp_on",
+                ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "block/" + "alexandrite_lamp_on")));
     }
 
     private void blockItem (RegistryObject<? extends Block> blockRegistryObject){
