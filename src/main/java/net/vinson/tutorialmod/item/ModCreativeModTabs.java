@@ -52,6 +52,8 @@ public class ModCreativeModTabs {
                         output.accept(ModBlocks.ALEXANDRITE_STAIR.get());
                         output.accept(ModBlocks.ALEXANDRITE_SLAB.get());
 
+                        output.accept(ModBlocks.ALEXANDRITE_LAMP.get());
+
                     }).build());
 
     public static void register(IEventBus eventBus){

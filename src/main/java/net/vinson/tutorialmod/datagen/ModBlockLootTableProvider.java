@@ -40,6 +40,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
 
     dropSelf(ModBlocks.ALEXANDRITE_FENCE.get());
     dropSelf(ModBlocks.ALEXANDRITE_WALL.get());
+    dropSelf(ModBlocks.ALEXANDRITE_LAMP.get());
+
 
     dropSelf(ModBlocks.ALEXANDRITE_STAIR.get());
     this.add(ModBlocks.ALEXANDRITE_SLAB.get(),
