@@ -1,4 +1,4 @@
-// 1.21	2026-12-08T15:00:24.6017407	Tags for minecraft:block mod id tutorialmod
+// 1.21	2026-12-11T16:09:13.402539	Tags for minecraft:block mod id tutorialmod
 7040c1554c67074e06991cf7ea99e691acfb8ddc data/minecraft/tags/block/fences.json
 8f61b67394cb2303f2111446266a199eeff13c4d data/minecraft/tags/block/fence_gates.json
 b8fde9fd5948d266056ff19538d8bb4ea801e8fa data/minecraft/tags/block/mineable/pickaxe.json
@@ -6,3 +6,5 @@ b1bab1e90f55555d80124da9b144a78e2f6bd408 data/minecraft/tags/block/needs_diamond
 73432599c4abe7f625a06c4082bfdd0549d536ed data/minecraft/tags/block/needs_iron_tool.json
 b444034cace3014cea128307a2e3b563128df416 data/minecraft/tags/block/needs_stone_tool.json
 e6dfaa2212b26282ddb31293aef983be64e2c864 data/minecraft/tags/block/walls.json
+40c93a71698d86898c18b632a248a12d2ec83372 data/tutorialmod/tags/block/incorrect_for_alexandrite_tool.json
+9268a020ddc75017c0843cd2c47b06d1d7885a8c data/tutorialmod/tags/block/need_alexandrite_tool.json
