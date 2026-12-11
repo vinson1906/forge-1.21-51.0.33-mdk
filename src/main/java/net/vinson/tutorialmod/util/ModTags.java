@@ -14,6 +14,9 @@ public class ModTags {
         private static TagKey<Block> createTag(String name){
             return BlockTags.create(ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID,name));
         }
+
+        public static TagKey<Block> NEED_ALEXANDRITE_TOOL = createTag("need_alexandrite_tool");
+        public static  TagKey<Block> INCORRECT_FOR_ALEXANDRITE_TOOL = createTag("incorrect_for_alexandrite_tool");
     }
     public static  class Items {
         public static final TagKey<Item> TRANSFORMABLE_ITEMS = createTag("transformable_items");

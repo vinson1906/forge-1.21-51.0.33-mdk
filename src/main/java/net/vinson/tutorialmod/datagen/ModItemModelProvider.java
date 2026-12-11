@@ -3,6 +3,7 @@ package net.vinson.tutorialmod.datagen;
 import net.minecraft.client.tutorial.Tutorial;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.client.model.generators.ItemModelBuilder;
 import net.minecraftforge.client.model.generators.ItemModelProvider;
@@ -32,7 +33,13 @@ public class ModItemModelProvider extends ItemModelProvider {
         wallItem(ModBlocks.ALEXANDRITE_WALL, ModBlocks.ALEXANDRITE_BLOCK);
 
         simpleBlockItem(ModBlocks.ALEXANDRITE_DOOR);
-        
+
+        handheldItems(ModItems.ALEXANDRITE_SWORD);
+        handheldItems(ModItems.ALEXANDRITE_PICKAXE);
+        handheldItems(ModItems.ALEXANDRITE_AXE);
+        handheldItems(ModItems.ALEXANDRITE_SHOVEL);
+        handheldItems(ModItems.ALEXANDRITE_HOE);
+
 
     }
 
@@ -52,6 +59,12 @@ public class ModItemModelProvider extends ItemModelProvider {
         this.withExistingParent(ForgeRegistries.BLOCKS.getKey(block.get()).getPath(), mcLoc("block/wall_inventory"))
                 .texture("wall",  ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID,
                         "block/" + ForgeRegistries.BLOCKS.getKey(baseBlock.get()).getPath()));
+    }
+
+    private ItemModelBuilder handheldItems(RegistryObject<Item> item){
+        return withExistingParent(item.getId().getPath(),
+                ResourceLocation.parse("item/handheld")).texture("layer0",
+                ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "item/" + item.getId().getPath()));
     }
 
     private ItemModelBuilder simpleBlockItem(RegistryObject<? extends Block> item) {
