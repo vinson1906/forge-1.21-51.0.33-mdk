@@ -42,7 +42,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .pattern("AAA")
                 .pattern("A#A")
                 .pattern("AAA")
-                .define('A',ModItems.CHISEL.get())
+                .define('A',ModItems.ALEXANDRITE.get())
                 .define('#', Items.TORCH)
                 .unlockedBy(getHasName(ModItems.ALEXANDRITE.get()), has(ModItems.ALEXANDRITE.get())).save(pRecipeOutput);
 

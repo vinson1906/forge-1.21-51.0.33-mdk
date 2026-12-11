@@ -1,4 +1,4 @@
-// 1.21	2026-12-09T10:24:20.8735398	Recipes
+// 1.21	2026-12-11T10:49:47.8553233	Recipes
 08c9f48a3b374e455a173dd608e3e0d2a1232660 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_alexandrite_deepslate_ore.json
 6b4d18dbe7a6054906eb6d8d302e0dd0393c6ce0 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_alexandrite_ore.json
 1d2007e5151a75296856a08d321d82d4cecdd9b4 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_raw_alexandrite.json
@@ -32,7 +32,7 @@ c61d68ec40d543d32c5a00738b2786de12a18157 data/tutorialmod/recipe/alexandrite_doo
 8f1730c97798bf82a8d3214282ece904ce06cc3a data/tutorialmod/recipe/alexandrite_fence.json
 fa675bee29d6aef3c5edc95c2de1eb2f1a983996 data/tutorialmod/recipe/alexandrite_fence_gate.json
 b098b61258bd2d23d5d0685c853a5ffd808da6c9 data/tutorialmod/recipe/alexandrite_from_magic_block.json
-9542064f084f37f8fb5fec50e0c1db52e79acd41 data/tutorialmod/recipe/alexandrite_lamp.json
+f7110af694b4fc078df4f70e0fcccd8d57e429ae data/tutorialmod/recipe/alexandrite_lamp.json
 1818c3ec09e7b4d084561d19e35e0dd656b39d53 data/tutorialmod/recipe/alexandrite_pressure_plate.json
 2dded83a93b9ee2adef1f5c971ed451395df25bd data/tutorialmod/recipe/alexandrite_slab.json
 486ece6d36b443da80c2d2b64e9690366ed4a697 data/tutorialmod/recipe/alexandrite_stair.json
