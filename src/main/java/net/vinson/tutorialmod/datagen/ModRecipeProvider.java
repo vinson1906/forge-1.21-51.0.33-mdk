@@ -46,6 +46,15 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .define('#', Items.TORCH)
                 .unlockedBy(getHasName(ModItems.ALEXANDRITE.get()), has(ModItems.ALEXANDRITE.get())).save(pRecipeOutput);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModItems.ICHIRAKU_RAMEN.get())
+                .pattern("AAA")
+                .pattern("ACA")
+                .pattern("AAA")
+                .define('A', ModItems.WHITE_ONION.get())
+                .define('C', Items.CHICKEN)
+                .unlockedBy(getHasName(ModItems.WHITE_ONION.get()), has(ModItems.WHITE_ONION.get())).save(pRecipeOutput);
+
+
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC,ModItems.ALEXANDRITE.get(),9)
                 .requires(ModBlocks.ALEXANDRITE_BLOCK.get())
                 .unlockedBy(getHasName(ModBlocks.ALEXANDRITE_BLOCK.get()), has(ModBlocks.ALEXANDRITE_BLOCK.get())).save(pRecipeOutput);
