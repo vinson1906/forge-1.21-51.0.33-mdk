@@ -23,10 +23,10 @@ Two things were done today:
 
 ### Features
 
-- ✅ **Alexandrite** — custom item named `alexandrite`.
-- ✅ **Alexandrite Block** — custom block named `alexandrite_block`, usually with a matching block item so it can be held, placed, mined, and displayed in inventories.
-- ✅ Standard Forge mod structure with item/block registration.
-- ✅ Data-driven assets for textures, models, recipes, loot tables, and language entries where applicable.
+- **Alexandrite** — custom item named `alexandrite`.
+- **Alexandrite Block** — custom block named `alexandrite_block`, usually with a matching block item so it can be held, placed, mined, and displayed in inventories.
+- Standard Forge mod structure with item/block registration.
+- Data-driven assets for textures, models, recipes, loot tables, and language entries where applicable.
 
 ### Suggested in-game names
 
