@@ -1,4 +1,4 @@
-// 1.21	2026-12-11T10:49:47.8553233	Recipes
+// 1.21	2026-12-23T14:35:22.9095382	Recipes
 08c9f48a3b374e455a173dd608e3e0d2a1232660 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_alexandrite_deepslate_ore.json
 6b4d18dbe7a6054906eb6d8d302e0dd0393c6ce0 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_alexandrite_ore.json
 1d2007e5151a75296856a08d321d82d4cecdd9b4 data/minecraft/advancement/recipes/misc/alexandrite_from_blasting_raw_alexandrite.json
@@ -20,6 +20,7 @@ f464673951035769e6b82b339887abe59ca88ca8 data/tutorialmod/advancement/recipes/bu
 0c4448fdf5db1479337c5d4268c981dba3ca780c data/tutorialmod/advancement/recipes/misc/alexandrite_from_magic_block.json
 667a932b13edfa3740fea298fe4561236d010e5e data/tutorialmod/advancement/recipes/misc/alexandrite_lamp.json
 9db6a3de13958a4012ed507931c9419f15b6cddc data/tutorialmod/advancement/recipes/misc/chisel.json
+4617a4b158cb5da1eadc7d4e7aa2189c122e4b04 data/tutorialmod/advancement/recipes/misc/ichiraku_ramen.json
 86252337955abfad5e0cdebc23c5c065e4a967b7 data/tutorialmod/advancement/recipes/redstone/alexandrite_button.json
 0e20410fb674950d6b7f8de4227516c2b6bcfbaa data/tutorialmod/advancement/recipes/redstone/alexandrite_door.json
 7d58cb2c514b0631fe542b3e9369306ccf96dd8e data/tutorialmod/advancement/recipes/redstone/alexandrite_fence_gate.json
@@ -39,3 +40,4 @@ f7110af694b4fc078df4f70e0fcccd8d57e429ae data/tutorialmod/recipe/alexandrite_lam
 b25468827811fac3975478b7e463eec622c33aa5 data/tutorialmod/recipe/alexandrite_trap_door.json
 29b14efaf9f9afbcfc7a0522d48843c71dfda9ec data/tutorialmod/recipe/alexandrite_wall.json
 114ea73c5b0cb05384694f0dbadf03b25ce0d2e8 data/tutorialmod/recipe/chisel.json
+4139f16a60dcb262b62ac04d96ea48b40547568e data/tutorialmod/recipe/ichiraku_ramen.json

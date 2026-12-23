@@ -25,6 +25,9 @@ public class ModItems {
     public static final RegistryObject<Item> WHITE_ONION = ITEMS.register("white_onion",
             () -> new Item(new Item.Properties().food(ModFoodProperties.WHITE_ONION)));
 
+    public static final RegistryObject<Item> ICHIRAKU_RAMEN = ITEMS.register("ichiraku_ramen",
+            () -> new Item(new Item.Properties().food(ModFoodProperties.ICHIRAKU_RAMEN)));
+
     public static final RegistryObject<Item> AURORA_ASHES = ITEMS.register("aurora_ashes",
             () -> new FuelItem(new Item.Properties(), 1200));
 

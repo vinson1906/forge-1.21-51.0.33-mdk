@@ -32,6 +32,8 @@ public class ModCreativeModTabs {
                         output.accept(ModItems.ALEXANDRITE_SHOVEL.get());
                         output.accept(ModItems.ALEXANDRITE_HOE.get());
 
+                        output.accept(ModItems.ICHIRAKU_RAMEN.get());
+
                     }).build() );
 
     public static final RegistryObject<CreativeModeTab> ALEXANDRITE_BLOCKS_TAB = CREATIVE_MOD_TABS.register("alexandrite_blocks_tab",
