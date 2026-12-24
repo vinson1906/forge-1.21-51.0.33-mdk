@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "tutorialmod:ichiraku_ramen"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_onion": {
+      "conditions": {
+        "items": [
+          {
+            "items": "tutorialmod:white_onion"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_white_onion"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "tutorialmod:ichiraku_ramen"
+    ]
+  }
+}
