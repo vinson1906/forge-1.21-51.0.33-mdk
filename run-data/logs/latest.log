@@ -1,27 +1,27 @@
-[24Dec2026 12:11:18.014] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\Student\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, tutorialmod, --all, --output, D:\java program\forge-1.21-51.0.33-mdk\src\generated\resources, --existing, D:\java program\forge-1.21-51.0.33-mdk\src\main\resources]
-[24Dec2026 12:11:18.016] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
-[24Dec2026 12:11:18.017] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.1 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
-[24Dec2026 12:11:18.092] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
-[24Dec2026 12:11:18.182] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/Student/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
-[24Dec2026 12:11:18.906] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[24Dec2026 12:11:19.477] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\Student\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, tutorialmod, --all, --output, D:\java program\forge-1.21-51.0.33-mdk\src\generated\resources, --existing, D:\java program\forge-1.21-51.0.33-mdk\src\main\resources]
-[24Dec2026 12:11:23.550] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 51.0.33, for MC 1.21 with MCP 20240613.102039
-[24Dec2026 12:11:23.550] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v51.0.33 Initialized
-[24Dec2026 12:11:23.585] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
-[24Dec2026 12:11:23.993] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [tutorialmod]
-[24Dec2026 12:11:24.060] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Student/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33_mapped_parchment_2024.07.28-1.21/forge-1.21-51.0.33_mapped_parchment_2024.07.28-1.21-recomp.jar%230!/assets/.mcassetsroot' uses unexpected schema
-[24Dec2026 12:11:24.061] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Student/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33_mapped_parchment_2024.07.28-1.21/forge-1.21-51.0.33_mapped_parchment_2024.07.28-1.21-recomp.jar%230!/data/.mcassetsroot' uses unexpected schema
-[24Dec2026 12:11:24.194] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[24Dec2026 12:11:24.329] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 133 ms
-[24Dec2026 12:11:24.330] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id tutorialmod
-[24Dec2026 12:11:24.336] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id tutorialmod finished after 6 ms
-[24Dec2026 12:11:24.336] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id tutorialmod
-[24Dec2026 12:11:24.337] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id tutorialmod finished after 1 ms
-[24Dec2026 12:11:24.338] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[24Dec2026 12:11:24.367] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 30 ms
-[24Dec2026 12:11:24.368] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: tutorialmod
-[24Dec2026 12:11:24.400] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: tutorialmod finished after 32 ms
-[24Dec2026 12:11:24.400] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: tutorialmod
-[24Dec2026 12:11:24.480] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: tutorialmod finished after 80 ms
-[24Dec2026 12:11:24.480] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 286 ms
-[24Dec2026 12:11:24.488] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 197, old count: 144, new count: 198, removed stale: 0, written: 53
+[24Dec2026 13:16:37.630] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\Student\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, tutorialmod, --all, --output, D:\java program\forge-1.21-51.0.33-mdk\src\generated\resources, --existing, D:\java program\forge-1.21-51.0.33-mdk\src\main\resources]
+[24Dec2026 13:16:37.633] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 21.0.13.1+2-LTS
+[24Dec2026 13:16:37.635] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.1 starting: java version 21.0.13.1 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[24Dec2026 13:16:37.747] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
+[24Dec2026 13:16:37.847] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/Student/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
+[24Dec2026 13:16:38.704] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[24Dec2026 13:16:39.463] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\Student\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, tutorialmod, --all, --output, D:\java program\forge-1.21-51.0.33-mdk\src\generated\resources, --existing, D:\java program\forge-1.21-51.0.33-mdk\src\main\resources]
+[24Dec2026 13:16:44.983] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 51.0.33, for MC 1.21 with MCP 20240613.102039
+[24Dec2026 13:16:44.984] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v51.0.33 Initialized
+[24Dec2026 13:16:45.018] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
+[24Dec2026 13:16:45.636] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [tutorialmod]
+[24Dec2026 13:16:45.703] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Student/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33_mapped_parchment_2024.07.28-1.21/forge-1.21-51.0.33_mapped_parchment_2024.07.28-1.21-recomp.jar%230!/assets/.mcassetsroot' uses unexpected schema
+[24Dec2026 13:16:45.704] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Student/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33_mapped_parchment_2024.07.28-1.21/forge-1.21-51.0.33_mapped_parchment_2024.07.28-1.21-recomp.jar%230!/data/.mcassetsroot' uses unexpected schema
+[24Dec2026 13:16:45.944] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[24Dec2026 13:16:46.145] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 200 ms
+[24Dec2026 13:16:46.146] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id tutorialmod
+[24Dec2026 13:16:46.167] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id tutorialmod finished after 21 ms
+[24Dec2026 13:16:46.168] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id tutorialmod
+[24Dec2026 13:16:46.172] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id tutorialmod finished after 4 ms
+[24Dec2026 13:16:46.172] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[24Dec2026 13:16:46.236] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 64 ms
+[24Dec2026 13:16:46.237] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: tutorialmod
+[24Dec2026 13:16:46.265] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: tutorialmod finished after 28 ms
+[24Dec2026 13:16:46.266] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: tutorialmod
+[24Dec2026 13:16:46.432] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: tutorialmod finished after 167 ms
+[24Dec2026 13:16:46.434] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 490 ms
+[24Dec2026 13:16:46.446] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 198, old count: 197, new count: 199, removed stale: 0, written: 1
